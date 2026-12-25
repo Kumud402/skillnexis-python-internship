@@ -1,5 +1,0 @@
-{
-  "name": "Asha",
-  "age": 20,
-  "skills": ["Python", "SQL"]
-}
